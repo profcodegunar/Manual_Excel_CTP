@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excel para Administración Bancaria | CTP</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <img src="assets/logo_ctp.png" alt="Logo CTP">
+    <button id="menuBtn">☰</button>
+    <div id="links">
+      <a href="#s01">S01</a><a href="#s02">S02</a><a href="#s03">S03</a><a href="#s04">S04</a><a href="#s05">S05</a><a href="#s06">S06</a><a href="#s07">S07</a><a href="#s08">S08</a>
+      <a href="#final">Trabajo final</a>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <div>
+      <span class="badge">Material educativo completo</span>
+      <h1>Excel para estudiantes de Administración Bancaria</h1>
+      <p>Web educativa con teoría, paso a paso, 5 ejemplos por tema, soluciones guiadas, archivos Excel por sesión y trabajo final integrador.</p>
+      <a href="#s01" class="btn">Iniciar curso</a>
+    </div>
+    <div class="hero-card">
+      <h3>Contenido incluido</h3>
+      <p>8 sesiones</p><p>40+ ejemplos</p><p>8 archivos Excel</p><p>Trabajo final</p>
+    </div>
+  </div>
+</header>
+<main>
+<section class="intro">
+<h2>Ruta de aprendizaje</h2>
+<p>El curso está diseñado para estudiantes del CTP en Administración Bancaria. Cada sesión tiene ejemplos bancarios reales: clientes, saldos, depósitos, retiros, créditos, búsqueda por DNI, filtros y dashboard.</p>
+<div class="cards">
+<a class="mini" href="#s01"><b>Sesión 01</b><span>Introducción a Excel</span></a><a class="mini" href="#s02"><b>Sesión 02</b><span>Fórmulas básicas</span></a><a class="mini" href="#s03"><b>Sesión 03</b><span>Funciones importantes</span></a><a class="mini" href="#s04"><b>Sesión 04</b><span>Función SI</span></a><a class="mini" href="#s05"><b>Sesión 05</b><span>Funciones de búsqueda</span></a><a class="mini" href="#s06"><b>Sesión 06</b><span>Ordenar y filtrar datos</span></a><a class="mini" href="#s07"><b>Sesión 07</b><span>Gráficos</span></a><a class="mini" href="#s08"><b>Sesión 08</b><span>Proyecto integrador</span></a>
+</div>
+</section>
+
+<section id="s01" class="session">
+  <div class="session-head">
+    <span>Sesión 01</span>
+    <h2>Introducción a Excel</h2>
+    <p>Entorno, celdas, filas, columnas, guardar y formato de tabla</p>
+    <a class="download" href="excel/Sesion_01_Introduccion_Excel.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Reconocer barra de fórmulas, hoja, libro, filas y columnas.</li><li>Crear una tabla de clientes bancarios.</li><li>Aplicar formato profesional: bordes, color, moneda y autoajuste.</li><li>Guardar el archivo en una carpeta de trabajo.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Identificar una celda</h4>
+        <code>Haz clic en B3. La celda activa se muestra con borde verde.</code>
+        <p><b>Solución/Ayuda:</b> B3 significa columna B y fila 3.</p>
+    </div><div class="example">
+        <h4>2. Escribir encabezados</h4>
+        <code>En A1 coloca DNI, en B1 Cliente, en C1 Producto.</code>
+        <p><b>Solución/Ayuda:</b> Luego selecciona la fila 1 y aplica negrita.</p>
+    </div><div class="example">
+        <h4>3. Autoajustar columnas</h4>
+        <code>Doble clic entre las letras A y B.</code>
+        <p><b>Solución/Ayuda:</b> El texto queda visible sin cortar.</p>
+    </div><div class="example">
+        <h4>4. Formato moneda</h4>
+        <code>Selecciona saldos y elige Moneda S/.</code>
+        <p><b>Solución/Ayuda:</b> Los valores se verán como S/ 1,250.00.</p>
+    </div><div class="example">
+        <h4>5. Guardar archivo</h4>
+        <code>Archivo > Guardar como > Carpeta Excel_CTP.</code>
+        <p><b>Solución/Ayuda:</b> Nombre sugerido: Sesion01_Clientes.xlsx.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_01_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s02" class="session">
+  <div class="session-head">
+    <span>Sesión 02</span>
+    <h2>Fórmulas básicas</h2>
+    <p>Suma, resta, multiplicación, división, porcentajes y saldos</p>
+    <a class="download" href="excel/Sesion_02_Formulas_Basicas.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Construir fórmulas con referencias de celda.</li><li>Calcular saldo final de operaciones bancarias.</li><li>Aplicar porcentajes a intereses y comisiones.</li><li>Copiar fórmulas hacia abajo correctamente.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Suma</h4>
+        <code>=C2+D2</code>
+        <p><b>Solución/Ayuda:</b> Saldo inicial + depósito.</p>
+    </div><div class="example">
+        <h4>2. Resta</h4>
+        <code>=C2-E2</code>
+        <p><b>Solución/Ayuda:</b> Saldo inicial - retiro.</p>
+    </div><div class="example">
+        <h4>3. Multiplicación</h4>
+        <code>=C2*F2</code>
+        <p><b>Solución/Ayuda:</b> Interés de un saldo.</p>
+    </div><div class="example">
+        <h4>4. División</h4>
+        <code>=G2/2</code>
+        <p><b>Solución/Ayuda:</b> Divide el saldo final en dos partes.</p>
+    </div><div class="example">
+        <h4>5. Porcentaje</h4>
+        <code>=G2*2%</code>
+        <p><b>Solución/Ayuda:</b> Calcula comisión del 2%.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_02_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s03" class="session">
+  <div class="session-head">
+    <span>Sesión 03</span>
+    <h2>Funciones importantes</h2>
+    <p>SUMA, PROMEDIO, MAX, MIN, CONTAR y CONTARA</p>
+    <a class="download" href="excel/Sesion_03_Funciones_Importantes.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Usar funciones estadísticas básicas.</li><li>Crear un resumen mensual bancario.</li><li>Diferenciar CONTAR y CONTARA.</li><li>Interpretar indicadores para tomar decisiones.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Total de depósitos</h4>
+        <code>=SUMA(B2:B13)</code>
+        <p><b>Solución/Ayuda:</b> Suma todos los depósitos del año.</p>
+    </div><div class="example">
+        <h4>2. Promedio de retiros</h4>
+        <code>=PROMEDIO(C2:C13)</code>
+        <p><b>Solución/Ayuda:</b> Obtiene retiro promedio mensual.</p>
+    </div><div class="example">
+        <h4>3. Máximo crédito</h4>
+        <code>=MAX(D2:D13)</code>
+        <p><b>Solución/Ayuda:</b> Encuentra mayor cantidad de créditos.</p>
+    </div><div class="example">
+        <h4>4. Mínimo crédito</h4>
+        <code>=MIN(D2:D13)</code>
+        <p><b>Solución/Ayuda:</b> Encuentra menor cantidad de créditos.</p>
+    </div><div class="example">
+        <h4>5. Contar meses</h4>
+        <code>=CONTARA(A2:A13)</code>
+        <p><b>Solución/Ayuda:</b> Cuenta meses escritos.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_03_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s04" class="session">
+  <div class="session-head">
+    <span>Sesión 04</span>
+    <h2>Función SI</h2>
+    <p>Decisiones automáticas para aprobación de créditos</p>
+    <a class="download" href="excel/Sesion_04_Funcion_SI_Creditos.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Aplicar SI simple en casos bancarios.</li><li>Usar operadores lógicos.</li><li>Combinar SI con Y para evaluar varias condiciones.</li><li>Crear mensajes automáticos para clientes.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. SI simple</h4>
+        <code>=SI(C2>=1800;"APROBADO";"RECHAZADO")</code>
+        <p><b>Solución/Ayuda:</b> Aprueba si el ingreso es suficiente.</p>
+    </div><div class="example">
+        <h4>2. SI con texto</h4>
+        <code>=SI(D2="Bueno";"Confiable";"Revisar")</code>
+        <p><b>Solución/Ayuda:</b> Evalúa historial crediticio.</p>
+    </div><div class="example">
+        <h4>3. SI con deuda</h4>
+        <code>=SI(E2<=1500;"Aceptable";"Alta")</code>
+        <p><b>Solución/Ayuda:</b> Clasifica la deuda.</p>
+    </div><div class="example">
+        <h4>4. SI + Y</h4>
+        <code>=SI(Y(C2>=1800;D2="Bueno";E2<=1500);"APROBADO";"RECHAZADO")</code>
+        <p><b>Solución/Ayuda:</b> Todas las condiciones deben cumplirse.</p>
+    </div><div class="example">
+        <h4>5. SI con cálculo</h4>
+        <code>=SI(F2="APROBADO";C2*3;0)</code>
+        <p><b>Solución/Ayuda:</b> Calcula monto máximo de crédito.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_04_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s05" class="session">
+  <div class="session-head">
+    <span>Sesión 05</span>
+    <h2>Funciones de búsqueda</h2>
+    <p>BUSCARV y BUSCARX para consultar clientes por DNI</p>
+    <a class="download" href="excel/Sesion_05_Busqueda_DNI.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Crear una base de clientes.</li><li>Buscar datos con DNI.</li><li>Extraer producto, agencia, saldo y asesor.</li><li>Comprender cuándo usar BUSCARV o BUSCARX.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Buscar cliente</h4>
+        <code>=BUSCARV(H2;A2:F20;2;FALSO)</code>
+        <p><b>Solución/Ayuda:</b> Devuelve el nombre del cliente por DNI.</p>
+    </div><div class="example">
+        <h4>2. Buscar producto</h4>
+        <code>=BUSCARV(H2;A2:F20;3;FALSO)</code>
+        <p><b>Solución/Ayuda:</b> Devuelve producto bancario.</p>
+    </div><div class="example">
+        <h4>3. Buscar agencia</h4>
+        <code>=BUSCARV(H2;A2:F20;4;FALSO)</code>
+        <p><b>Solución/Ayuda:</b> Devuelve agencia.</p>
+    </div><div class="example">
+        <h4>4. Buscar saldo</h4>
+        <code>=BUSCARV(H2;A2:F20;5;FALSO)</code>
+        <p><b>Solución/Ayuda:</b> Devuelve saldo.</p>
+    </div><div class="example">
+        <h4>5. BUSCARX</h4>
+        <code>=BUSCARX(H2;A2:A20;B2:B20)</code>
+        <p><b>Solución/Ayuda:</b> Alternativa moderna y más flexible.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_05_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s06" class="session">
+  <div class="session-head">
+    <span>Sesión 06</span>
+    <h2>Ordenar y filtrar datos</h2>
+    <p>Organización de bases bancarias</p>
+    <a class="download" href="excel/Sesion_06_Ordenar_Filtrar.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Activar filtros en una base de datos.</li><li>Filtrar por producto, agencia, estado y riesgo.</li><li>Ordenar saldos de mayor a menor.</li><li>Analizar resultados filtrados.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Filtro por estado</h4>
+        <code>Estado > seleccionar Activo</code>
+        <p><b>Solución/Ayuda:</b> Muestra clientes activos.</p>
+    </div><div class="example">
+        <h4>2. Filtro por agencia</h4>
+        <code>Agencia > Satipo</code>
+        <p><b>Solución/Ayuda:</b> Muestra solo esa agencia.</p>
+    </div><div class="example">
+        <h4>3. Ordenar saldo</h4>
+        <code>Saldo > ordenar de mayor a menor</code>
+        <p><b>Solución/Ayuda:</b> Prioriza clientes con mayor saldo.</p>
+    </div><div class="example">
+        <h4>4. Filtro por producto</h4>
+        <code>Producto > Crédito</code>
+        <p><b>Solución/Ayuda:</b> Muestra clientes con crédito.</p>
+    </div><div class="example">
+        <h4>5. Filtro por riesgo</h4>
+        <code>Riesgo > Alto</code>
+        <p><b>Solución/Ayuda:</b> Identifica clientes de riesgo.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_06_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s07" class="session">
+  <div class="session-head">
+    <span>Sesión 07</span>
+    <h2>Gráficos</h2>
+    <p>Visualización de operaciones bancarias</p>
+    <a class="download" href="excel/Sesion_07_Graficos.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Crear gráficos de columnas, barras, circular y líneas.</li><li>Comparar depósitos y retiros.</li><li>Visualizar créditos aprobados y rechazados.</li><li>Crear un pequeño dashboard con títulos y etiquetas.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Columnas</h4>
+        <code>Mes + depósitos</code>
+        <p><b>Solución/Ayuda:</b> Compara depósitos por mes.</p>
+    </div><div class="example">
+        <h4>2. Barras</h4>
+        <code>Agencias + saldos</code>
+        <p><b>Solución/Ayuda:</b> Compara agencias.</p>
+    </div><div class="example">
+        <h4>3. Circular</h4>
+        <code>Aprobados vs rechazados</code>
+        <p><b>Solución/Ayuda:</b> Muestra proporciones.</p>
+    </div><div class="example">
+        <h4>4. Líneas</h4>
+        <code>Mes + depósitos</code>
+        <p><b>Solución/Ayuda:</b> Muestra tendencia mensual.</p>
+    </div><div class="example">
+        <h4>5. Dashboard</h4>
+        <code>2 gráficos + 4 indicadores</code>
+        <p><b>Solución/Ayuda:</b> Resume información para exponer.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_07_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="s08" class="session">
+  <div class="session-head">
+    <span>Sesión 08</span>
+    <h2>Proyecto integrador</h2>
+    <p>Sistema básico de control bancario en Excel</p>
+    <a class="download" href="excel/Sesion_08_Proyecto_Integrador.xlsx" download>Descargar archivo Excel de la sesión</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Objetivos</h3>
+      <ul><li>Integrar tablas, fórmulas, funciones, búsqueda, filtros y gráficos.</li><li>Diseñar un archivo bancario ordenado y profesional.</li><li>Construir indicadores automáticos.</li><li>Presentar un trabajo final completo.</li></ul>
+    </div>
+    <div class="panel">
+      <h3>Paso a paso de trabajo</h3>
+      <ol><li>1. Descarga el archivo de práctica de la sesión.</li><li>2. Revisa la hoja Datos y observa los encabezados.</li><li>3. Lee la explicación de la web antes de escribir la fórmula.</li><li>4. Escribe la fórmula en la primera fila de resultado.</li><li>5. Copia la fórmula hacia abajo con el controlador de relleno.</li><li>6. Revisa la hoja Resuelto para comparar.</li><li>7. Desarrolla el Trabajo de la sesión sin copiar la solución.</li></ol>
+    </div>
+  </div>
+  <h3 class="sub">Ejemplos con solución y ayuda</h3>
+  <div class="examples"><div class="example">
+        <h4>1. Saldo automático</h4>
+        <code>=F2-G2</code>
+        <p><b>Solución/Ayuda:</b> Depósito menos retiro.</p>
+    </div><div class="example">
+        <h4>2. Aprobación de crédito</h4>
+        <code>=SI(C2>=1800;"APROBADO";"RECHAZADO")</code>
+        <p><b>Solución/Ayuda:</b> Decisión automática.</p>
+    </div><div class="example">
+        <h4>3. Conteo aprobados</h4>
+        <code>=CONTAR.SI(I2:I21;"APROBADO")</code>
+        <p><b>Solución/Ayuda:</b> Cuenta clientes aprobados.</p>
+    </div><div class="example">
+        <h4>4. Búsqueda por DNI</h4>
+        <code>=BUSCARV(L2;A2:I21;2;FALSO)</code>
+        <p><b>Solución/Ayuda:</b> Consulta cliente.</p>
+    </div><div class="example">
+        <h4>5. Resumen con gráfico</h4>
+        <code>SUMA + PROMEDIO + gráfico</code>
+        <p><b>Solución/Ayuda:</b> Presenta indicadores finales.</p>
+    </div></div>
+  <div class="task">
+    <h3>Trabajo para estudiantes</h3>
+    <p>Crear o completar el archivo de la sesión con datos propios. Debe incluir formato profesional, fórmulas correctas, revisión con la hoja Resuelto y entrega con el nombre: <b>Apellidos_Sesion_08_Excel.xlsx</b>.</p>
+  </div>
+</section>
+<section id="final" class="session final">
+  <div class="session-head">
+    <span>Trabajo Final</span>
+    <h2>Sistema básico de control bancario en Excel</h2>
+    <p>El estudiante integrará todo lo aprendido en un solo archivo profesional.</p>
+    <a class="download" href="excel/Sesion_08_Proyecto_Integrador.xlsx" download>Descargar plantilla del proyecto final</a>
+  </div>
+  <div class="grid two">
+    <div class="panel">
+      <h3>Debe contener</h3>
+      <ul>
+        <li>Base de mínimo 20 clientes.</li>
+        <li>Depósitos, retiros y saldo automático.</li>
+        <li>Evaluación de crédito con función SI.</li>
+        <li>Consulta por DNI con BUSCARV o BUSCARX.</li>
+        <li>Resumen con SUMA, PROMEDIO, MAX, MIN, CONTAR y CONTARA.</li>
+        <li>Filtros por producto, agencia, estado y riesgo.</li>
+        <li>Mínimo 2 gráficos con título y etiquetas.</li>
+        <li>Diseño con colores institucionales.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Rúbrica sugerida</h3>
+      <table>
+        <tr><th>Criterio</th><th>Puntaje</th></tr>
+        <tr><td>Base de datos ordenada</td><td>4 pts</td></tr>
+        <tr><td>Fórmulas y funciones correctas</td><td>6 pts</td></tr>
+        <tr><td>Búsqueda y filtros</td><td>4 pts</td></tr>
+        <tr><td>Gráficos y presentación</td><td>4 pts</td></tr>
+        <tr><td>Explicación del resultado</td><td>2 pts</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <img src="assets/logo_ctp.png" alt="Logo CTP">
+  <p>ING. GUNAR CASTRO IÑIGO</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
